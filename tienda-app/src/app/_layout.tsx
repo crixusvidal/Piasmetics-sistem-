@@ -1,4 +1,6 @@
 import { Stack } from "expo-router";
+import { useEffect } from "react";
+import { Platform } from "react-native";
 import { StatusBar } from "expo-status-bar";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { Dialogos } from "../components/Dialogos";
@@ -6,6 +8,9 @@ import { StoreProvider } from "../lib/store";
 import { colores } from "../lib/tema";
 
 export default function RootLayout() {
+  useEffect(() => {
+    if (Platform.OS === "web" && "serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+  }, []);
   return (
     <SafeAreaProvider>
       <StoreProvider>

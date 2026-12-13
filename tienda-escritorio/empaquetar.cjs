@@ -14,6 +14,7 @@ const salida = path.join(aqui, "salida");
 (async () => {
   console.log("1/4 Compilando la app web…");
   execSync("npx expo export -p web", { cwd: app, stdio: "inherit" });
+  execSync("node scripts/hacer-instalable.cjs dist", { cwd: app, stdio: "inherit" });
   fs.rmSync(prep, { recursive: true, force: true });
   fs.mkdirSync(prep, { recursive: true });
   fs.cpSync(path.join(app, "dist"), path.join(prep, "web"), { recursive: true });

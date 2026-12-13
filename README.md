@@ -21,6 +21,10 @@ Expand-Archive codigo\capturas\mi-tienda-pc.zip -DestinationPath . -Force
 
 Para actualizar: `cd codigo`, `git pull` y volver a ejecutar `Expand-Archive`.
 
+## Celular y tablet
+
+La versión web se instala como app en Android e iPhone/iPad. Pasos en `tienda-app/GUIA-CELULAR.md`.
+
 ## Crear MiTienda.exe (Windows)
 
 Con Git y Node.js instalados, en PowerShell:

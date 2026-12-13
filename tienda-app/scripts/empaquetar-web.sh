@@ -3,6 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 npx expo export -p web
+node scripts/hacer-instalable.cjs dist
 rm -rf paquete && mkdir -p paquete/mi-tienda
 cp -r dist paquete/mi-tienda/app
 cp scripts/servidor-local.cjs paquete/mi-tienda/servidor-local.cjs
