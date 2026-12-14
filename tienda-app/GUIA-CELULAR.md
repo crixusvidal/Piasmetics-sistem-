@@ -2,13 +2,16 @@
 
 La forma más simple: publicar la versión web una vez y luego «instalarla» en cada equipo. Se ve como una app, con su ícono, a pantalla completa y funciona sin internet después de abrirla un par de veces.
 
-## 1. Publicar (una sola vez, gratis)
+## 1. Publicar (una sola vez, gratis, desde el celular)
 
-1. En el PC, descomprime `capturas/mi-tienda-web.zip` en una carpeta.
-2. Entra a https://app.netlify.com/drop (crea una cuenta gratis si te la pide).
-3. Arrastra esa carpeta a la página. Te da una dirección `https://algo.netlify.app`. Anótala (puedes cambiarle el nombre en *Site settings*).
+La app ya está compilada en la carpeta `docs/` del repositorio. Solo falta activar GitHub Pages:
 
-Sirve igual Vercel o Cloudflare Pages. Debe ser `https` para que la cámara y la instalación funcionen.
+1. En el navegador del celular entra a github.com e inicia sesión.
+2. Abre el repositorio **crixusvidal/Piasmetics-sistem-** → **Settings** → **Pages** (en el celular, si no ves el menú, activa «Versión para computadora» en el navegador).
+3. En **Build and deployment** → **Source**: elige **Deploy from a branch**. En **Branch**: elige **main** y la carpeta **/docs**. Toca **Save**.
+4. Espera 1 a 2 minutos y recarga. Arriba aparece la dirección: **https://crixusvidal.github.io/Piasmetics-sistem-/**
+
+Para publicar una versión nueva después: `tienda-app/scripts/publicar-pages.sh` y subir la carpeta `docs/` a `main`.
 
 ## 2. Instalar en cada equipo
 

@@ -9,7 +9,7 @@ import { colores } from "../lib/tema";
 
 export default function RootLayout() {
   useEffect(() => {
-    if (Platform.OS === "web" && "serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+    if (Platform.OS === "web" && "serviceWorker" in navigator) navigator.serviceWorker.register(`${process.env.EXPO_PUBLIC_BASE_URL ?? ""}/sw.js`).catch(() => {});
   }, []);
   return (
     <SafeAreaProvider>
